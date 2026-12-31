@@ -1,0 +1,18 @@
+{
+  "name": "overzaki",
+  "displayName": "OverZaki",
+  "version": "1.0.0",
+  "description": "Find out-of-stock products, compare collected sales by channel and currency, and check storefront drafts in your OverZaki store.",
+  "author": {
+    "name": "OverZaki",
+    "url": "https://www.overzaki.com/en"
+  },
+  "homepage": "https://dash.overzaki.com/claude-connector.html",
+  "documentationUrl": "https://dash.overzaki.com/claude-connector.html",
+  "supportUrl": "https://www.overzaki.com/en/contact-us",
+  "privacyPolicyUrl": "https://dash.overzaki.com/claude-privacy.html",
+  "termsOfServiceUrl": "https://www.overzaki.com/en/terms",
+  "icon": "./logo.png",
+  "license": "LicenseRef-Proprietary",
+  "keywords": ["overzaki", "ecommerce", "inventory", "sales", "storefront", "مخزون", "مبيعات"]
+}
