@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "overzaki": {
+      "type": "http",
+      "url": "https://production.overzaki.org/api/mcp/claude"
+    }
+  }
+}
